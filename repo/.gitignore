@@ -1,0 +1,6 @@
+*.json
+*.html
+!*.erb.html
+server.log
+*.log
+.DS_Store
