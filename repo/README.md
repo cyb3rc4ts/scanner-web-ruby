@@ -2,7 +2,7 @@
 
 Un mini scanner de vulnérabilités web (XSS réfléchie, injection SQL, redirection ouverte, en-têtes de sécurité, cookies) avec une intégration optionnelle à l'API RPC de Metasploit pour lancer des modules `auxiliary` (scanners de détection).
 
-## ⚠️ Avertissement
+##  Avertissement
 
 N'utilise ce scanner que sur des cibles que tu es autorisé à tester : tes propres applications, ou des environnements d'entraînement (DVWA, OWASP Juice Shop, Hack The Box...). Sonder un site sans autorisation est illégal dans la plupart des pays.
 
